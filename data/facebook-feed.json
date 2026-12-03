@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T14:22:18.145Z",
+  "updatedAt": "2026-12-03T16:53:23.914Z",
   "source": "facebook",
   "sourceUrl": "https://www.facebook.com/people/ELRadio-908-FM/61584365428208/",
   "crawlerUrl": "https://mbasic.facebook.com/943822595472447",
@@ -27,13 +27,14 @@
     }
   ],
   "fetchStatus": {
-    "state": "backoff",
-    "checkedAt": "2026-12-03T14:52:21.227Z",
-    "lastSuccessAt": "2026-12-03T14:22:18.145Z",
-    "lastErrorAt": "2026-12-03T14:52:21.227Z",
-    "lastErrorType": "http_429",
-    "lastErrorMessage": "Facebook rate limit HTTP 429 for https://mbasic.facebook.com/943822595472447",
-    "backoffUntil": "2026-12-03T16:52:21.227Z",
-    "consecutiveFailures": 1
+    "state": "ok",
+    "checkedAt": "2026-12-03T16:53:23.914Z",
+    "lastSuccessAt": "2026-12-03T16:53:23.914Z",
+    "lastErrorAt": "",
+    "lastErrorType": "",
+    "lastErrorMessage": "",
+    "backoffUntil": "",
+    "consecutiveFailures": 0,
+    "previousUpdatedAt": "2026-12-03T14:22:18.145Z"
   }
 }
