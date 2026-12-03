@@ -27,14 +27,13 @@
     }
   ],
   "fetchStatus": {
-    "state": "ok",
-    "checkedAt": "2026-12-03T14:22:18.145Z",
+    "state": "backoff",
+    "checkedAt": "2026-12-03T14:52:21.227Z",
     "lastSuccessAt": "2026-12-03T14:22:18.145Z",
-    "lastErrorAt": "",
-    "lastErrorType": "",
-    "lastErrorMessage": "",
-    "backoffUntil": "",
-    "consecutiveFailures": 0,
-    "previousUpdatedAt": "2026-12-03T13:52:10.184Z"
+    "lastErrorAt": "2026-12-03T14:52:21.227Z",
+    "lastErrorType": "http_429",
+    "lastErrorMessage": "Facebook rate limit HTTP 429 for https://mbasic.facebook.com/943822595472447",
+    "backoffUntil": "2026-12-03T16:52:21.227Z",
+    "consecutiveFailures": 1
   }
 }
