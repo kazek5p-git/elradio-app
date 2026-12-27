@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:48:57.468Z",
+  "updatedAt": "2026-12-27T12:19:09.785Z",
   "source": "facebook",
   "sourceUrl": "https://www.facebook.com/people/ELRadio-908-FM/61584365428208/",
   "crawlerUrl": "https://mbasic.facebook.com/943822595472447",
@@ -28,13 +28,13 @@
   ],
   "fetchStatus": {
     "state": "ok",
-    "checkedAt": "2026-12-27T11:48:57.468Z",
-    "lastSuccessAt": "2026-12-27T11:48:57.468Z",
+    "checkedAt": "2026-12-27T12:19:09.785Z",
+    "lastSuccessAt": "2026-12-27T12:19:09.785Z",
     "lastErrorAt": "",
     "lastErrorType": "",
     "lastErrorMessage": "",
     "backoffUntil": "",
     "consecutiveFailures": 0,
-    "previousUpdatedAt": "2026-12-27T11:18:42.393Z"
+    "previousUpdatedAt": "2026-12-27T11:48:57.468Z"
   }
 }
